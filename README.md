@@ -15,7 +15,7 @@ My fix for shadow-stack protection in Fedora's `libzstd` was [merged into Fedora
 
 **Now**
 
-- SWE Intern, AQUAVIEW (Nov 2026 to now)
+- SWE Intern, IaaS (Nov 2026 to now)
 - Learning Assistant, USM: General Chemistry I/II, Computer Systems
 - Undergraduate Research Assistant, EPIC at Ole Miss (Summer 2026)
 

@@ -35,6 +35,8 @@ Open to internships and research.
 
 ### [MIPS datapath](https://github.com/eclipsu/mips-datapath-emu)
 
+<a href="http://mips.shrestharajeev.com.np/"><img src="Images/projects/mips-datapath.png" alt="MIPS datapath emulator stepping through addi in the browser" width="100%" /></a>
+
 A 32-bit MIPS CPU built from scratch that runs in the browser. Step a program through the single-cycle datapath and watch every bus, control signal and register change. 22 instructions. The C++17 core is compiled to WebAssembly and tested with GoogleTest.
 
 `C++17` `WebAssembly` `TypeScript`
@@ -45,6 +47,8 @@ A 32-bit MIPS CPU built from scratch that runs in the browser. Step a program th
     <td valign="top" width="50%">
 
 ### [PingMyNest](https://github.com/oscusm/PingMyNest)
+
+<a href="https://pingmynest.lol"><img src="Images/projects/pingmynest.jpg" alt="PingMyNest home page with class search" width="100%" /></a>
 
 Emails USM students the moment a seat opens in a full class. A Go worker pool polls live seat counts, diffs them in Postgres and queues alerts through Redis. 100+ students get alerts.
 
@@ -59,11 +63,9 @@ Emails USM students the moment a seat opens in a full class. A Go worker pool po
 
 ### [MiniDB](https://github.com/eclipsu/minidb)
 
-A small SQL database written in C++17 with no libraries: tokenizer, parser, executor and a hand-written B-tree. A keyed `WHERE id = k` lookup at 10k rows dropped from about 1,380 µs to 11 µs.
+<a href="https://github.com/eclipsu/minidb"><img src="Images/projects/minidb.png" alt="MiniDB SQL prompt running CREATE, INSERT and SELECT" width="100%" /></a>
 
-```
-db > SELECT name FROM players WHERE id = 42;
-```
+A small SQL database written in C++17 with no libraries: tokenizer, parser, executor and a hand-written B-tree. A keyed `WHERE id = k` lookup at 10k rows dropped from about 1,380 µs to 11 µs.
 
 `C++17` `B-tree` `SQL`
 
@@ -73,6 +75,8 @@ db > SELECT name FROM players WHERE id = 42;
     <td valign="top" width="50%">
 
 ### [Pomopal](https://pomopal.lol)
+
+<a href="https://pomopal.lol"><img src="Images/projects/pomopal.png" alt="Pomopal focus timer" width="100%" /></a>
 
 A study timer that keeps streaks honest across time zones, with live friend presence and leaderboards. 70+ people use it across 4 time zones.
 

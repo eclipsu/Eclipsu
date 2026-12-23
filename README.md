@@ -33,7 +33,7 @@ Open to internships and research.
   <tr>
     <td valign="top" width="50%">
 
-### [Tiny MIPS CPU](https://github.com/eclipsu/mips-datapath-emu)
+### [Tiny MIPS CPU](https://github.com/eclipsu/tiny-mips-cpu)
 
 <a href="http://mips.shrestharajeev.com.np/"><img src="Images/projects/mips-datapath.png" alt="MIPS datapath emulator stepping through addi in the browser" width="100%" /></a>
 

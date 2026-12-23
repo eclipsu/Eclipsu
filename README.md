@@ -33,7 +33,7 @@ Open to internships and research.
   <tr>
     <td valign="top" width="50%">
 
-### [MIPS datapath](https://github.com/eclipsu/mips-datapath-emu)
+### [Tiny MIPS CPU](https://github.com/eclipsu/mips-datapath-emu)
 
 <a href="http://mips.shrestharajeev.com.np/"><img src="Images/projects/mips-datapath.png" alt="MIPS datapath emulator stepping through addi in the browser" width="100%" /></a>
 
@@ -41,7 +41,7 @@ A 32-bit MIPS CPU built from scratch that runs in the browser. Step a program th
 
 `C++17` `WebAssembly` `TypeScript`
 
-[Live demo](http://mips.shrestharajeev.com.np/) · [Repo](https://github.com/eclipsu/mips-datapath-emu)
+[Live demo](http://mips.shrestharajeev.com.np/) · [Repo](https://github.com/eclipsu/tiny-mips-cpu)
 
 </td>
     <td valign="top" width="50%">
